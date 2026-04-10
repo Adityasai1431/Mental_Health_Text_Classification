@@ -1,7 +1,3 @@
-Here’s a **clean, professional README.md** tailored for your NLP project 👇
-
----
-
 # 🧠 Mental Health Text Classification & NLP Analysis
 
 ## 📌 Project Overview
